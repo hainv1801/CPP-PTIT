@@ -1,0 +1,1 @@
+{"name":"Local: TIM KIEM GIANG VIEN","url":"d:\\C++\\TIM KIEM GIANG VIEN.cpp","tests":[{"id":1731593984181,"input":"3\nNguyen Manh Son\nCong nghe phan mem\nVu Hoai Nam\nKhoa hoc may tinh\nDang Minh Tuan\nAn toan thong tin\n1\naN","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\TIM KIEM GIANG VIEN.cpp","group":"local","local":true}

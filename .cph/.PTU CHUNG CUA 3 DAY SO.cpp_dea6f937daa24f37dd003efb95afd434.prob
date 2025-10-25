@@ -1,0 +1,1 @@
+{"name":"Local: PTU CHUNG CUA 3 DAY SO","url":"d:\\C++\\PTU CHUNG CUA 3 DAY SO.cpp","tests":[{"id":1729707459530,"input":"1\n7 6 9\n1 5 10 20 20 40 80\n6 7 20 20 80 100\n3 4 15 20 20 30 70 80 120","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\PTU CHUNG CUA 3 DAY SO.cpp","group":"local","local":true}

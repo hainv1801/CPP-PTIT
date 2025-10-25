@@ -1,0 +1,1 @@
+{"name":"Local: TRE NHAT GIA NHAT","url":"d:\\C++\\TRE NHAT GIA NHAT.cpp","tests":[{"id":1730945786711,"input":"5\nNam 01/10/1991\nAn 30/12/1990\nBinh 15/08/1993\nTam 18/09/1990\nTruong 20/09/1990","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\TRE NHAT GIA NHAT.cpp","group":"local","local":true}

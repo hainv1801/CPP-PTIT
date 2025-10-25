@@ -1,0 +1,1 @@
+{"name":"Local: DIA CHI EMAIL 2","url":"d:\\C++\\DIA CHI EMAIL 2.cpp","tests":[{"id":1730711705199,"input":"4\n\n    nGUYEn    quaNG   vInH  \n\n   tRan   thi THU    huOnG\n\n   nGO   quoC  VINH\n\n lE            tuAn    aNH","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\DIA CHI EMAIL 2.cpp","group":"local","local":true}

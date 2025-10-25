@@ -1,0 +1,1 @@
+{"name":"Local: KHOANG CACH BANG X","url":"d:\\C++\\KHOANG CACH BANG X.cpp","tests":[{"id":1729702472835,"input":"2\n6 78\n5 20 3 2 5 80\n5 45\n90 70 20 80 50","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\KHOANG CACH BANG X.cpp","group":"local","local":true}

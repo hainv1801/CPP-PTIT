@@ -1,0 +1,1 @@
+{"name":"Local: CHIA HET CHO 3 SO NGUYEN","url":"d:\\C++\\CHIA HET CHO 3 SO NGUYEN.cpp","tests":[{"id":1727102938089,"input":"3\n\n2  3  5  4\n\n4  5  6  3\n\n3  5  7  2","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\CHIA HET CHO 3 SO NGUYEN.cpp","group":"local","local":true}

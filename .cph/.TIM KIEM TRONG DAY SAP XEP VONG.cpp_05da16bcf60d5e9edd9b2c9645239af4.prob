@@ -1,0 +1,1 @@
+{"name":"Local: TIM KIEM TRONG DAY SAP XEP VONG","url":"d:\\C++\\TIM KIEM TRONG DAY SAP XEP VONG.cpp","tests":[{"id":1729696910871,"input":"2\n10 3\n5 6 7 8 9 10 1 2 3 4\n10 3\n1 2 3 4 5 6 7 8 9 10","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\TIM KIEM TRONG DAY SAP XEP VONG.cpp","group":"local","local":true}

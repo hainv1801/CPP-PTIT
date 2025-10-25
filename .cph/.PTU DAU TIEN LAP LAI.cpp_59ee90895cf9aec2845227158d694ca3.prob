@@ -1,0 +1,1 @@
+{"name":"Local: PTU DAU TIEN LAP LAI","url":"d:\\C++\\PTU DAU TIEN LAP LAI.cpp","tests":[{"id":1729700046918,"input":"2\n5\n4 5 1 2 1\n6\n10 20 30 30 20  7","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\PTU DAU TIEN LAP LAI.cpp","group":"local","local":true}

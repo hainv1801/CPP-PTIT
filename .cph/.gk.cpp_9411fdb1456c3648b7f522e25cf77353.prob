@@ -1,0 +1,1 @@
+{"name":"Local: gk","url":"d:\\C++\\gk.cpp","tests":[{"id":1730442695716,"input":"3\n1 2\n3 10\n5 5\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\gk.cpp","group":"local","local":true}

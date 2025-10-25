@@ -1,0 +1,1 @@
+{"name":"Local: CARO","url":"d:\\C++\\CARO.cpp","tests":[{"id":1732981453304,"input":"1\nx.oo\no.ox\nxox.\n...o","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\CARO.cpp","group":"local","local":true}

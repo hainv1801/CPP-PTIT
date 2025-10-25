@@ -1,0 +1,1 @@
+{"name":"Local: GIAI CUU","url":"d:\\C++\\GIAI CUU.cpp","tests":[{"id":1733236244608,"input":"POWER : 100\nBLOOD : 100\nALIVE\n6\nwitch 77\nmushroom\npea\npea\nsoldier 164\nsoldier 137\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\GIAI CUU.cpp","group":"local","local":true}

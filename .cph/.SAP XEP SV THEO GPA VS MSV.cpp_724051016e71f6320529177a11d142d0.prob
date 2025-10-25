@@ -1,0 +1,1 @@
+{"name":"Local: SAP XEP SV THEO GPA VS MSV","url":"d:\\C++\\SAP XEP SV THEO GPA VS MSV.cpp","tests":[{"id":1733129620734,"input":"2\nngUYen Van NaM\nCNTT1\n2/12/1994\n2.17\nNguyen QuanG hAi\nCNTT2\n1/9/1994\n3.0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\SAP XEP SV THEO GPA VS MSV.cpp","group":"local","local":true}
